@@ -116,6 +116,7 @@ Other languages
 
 -   Multiple languages: [Wordle game](https://wordlegame.org/)
 -   Turkish: [Harf Avı](https://harfavi.com/) (TDK dictionary, 4–9 letters, unlimited mode)
+-   Ukrainian: [Bukvytsia](https://bukvytsia.pages.dev/) (5-letter word of the day, statistics, emoji-grid sharing)
 
 Non-word guesses
 ----------------
