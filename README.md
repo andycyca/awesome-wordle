@@ -82,6 +82,7 @@ Alternate rules
 -   Connect two 4-letter words: [Weaver](https://wordwormdormdork.com/)
 -   Crossword + Wordle:
     [Crosswordle](https://crosswordle.serializer.ca/)
+-   Daily reverse-trivia word game where you are given seven answers and write the rarest true prompt for each within 60 seconds: [Unkrillion](https://unkrillion.cc/)
 -   Guess a 5-letter string (not necessarily a letter): [Play
     Nerdle](http://www.playnerdle.com/)
 -   Interlocked guesses: [Squardle](https://fubargames.se/squardle/)
