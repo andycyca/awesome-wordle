@@ -53,6 +53,7 @@ Alternative word lists
 -   LGBT+ vocabulary: [Queerdle](https://queerdle.com/)
 -   LoTR: [Lordle of the
     Rings](https://digitaltolkien.github.io/vue-wordle/)
+-   Medical vocabulary (daily rare-answer trivia): [Medical Krillion](https://medicalkrillion.net/)
 -   Musical and choral vocabulary: [Bydrle](https://www.byrdle.net/)
 -   NSFW vocabulary: [Lewdle](https://www.lewdlegame.com/)
 -   Pet-related vocabulary: [Pawrdle](https://www.pawrdle.com/)
