@@ -49,7 +49,6 @@ Alternative word lists
 -   Doctor Who vocabulary: [Doctor
     Whodle](https://doctor-whodle.vercel.app/)
 -   Food: [Foodle](https://food-le.co/)
--   IATA Codes: [Airportle](https://airportle.scottscheapflights.com/)
 -   LGBT+ vocabulary: [Queerdle](https://queerdle.com/)
 -   LoTR: [Lordle of the
     Rings](https://digitaltolkien.github.io/vue-wordle/)
@@ -60,14 +59,11 @@ Alternative word lists
 -   Profanities: [Sweardle](https://sweardle.com/)
 -   SEO terms: [Searchdle](https://wtfseo.com/searchdle/)
 -   Star Wars: [Star Wordle](https://www.starwordle.com/)
--   Taylor Swift-adjacent: [Taylordle](https://www.taylordle.com/)
 
 ### Sports
 
 -   College football: [CFBordle](https://cfbordle.redditcfb.com/)
 -   Current NBA player: [Poeltl](https://poeltl.dunk.town/)
--   Cyclists: [Bikle](https://giop98.github.io/bikle/)
--   Hockey: [Gordle](https://gordle.herokuapp.com/)
 -   MLB players: [WARdle](https://wardle.app/)
 -   NFL players: [Weddle](https://www.weddlegame.com/)
 -   Soccer players: [Futbolle](https://futbolle.com/)
@@ -91,14 +87,10 @@ Alternate rules
     wordle](https://swag.github.io/evil-wordle/)
 -   Navigate guesses based on an answer:
     [Reversle](https://reversle.net/)
--   Narrowed-down pool guesses based on a set of correct letters:
-    [Optimle](https://optimle.meow.garden/)
 -   Objective is to lose, restrictions on information to use:
     [Survivle](https://lazyguyy.github.io/survivle/)
 -   Objective is to maximize number of guesses:
     [Antiwordle](https://www.antiwordle.com/)
--   Play a round of Wordle and then guess another playuer’s guesses:
-    [Word-wordle-dle](https://wor-wordle-dle.com/)
 -   Password guessing (alphanumeric + symbol characters):
     [Passwordle](https://passwordle.com/)
 -   Positional clues (based on alphabetic order): [Wordle
@@ -126,7 +118,6 @@ Non-word guesses
     [Flaggle](https://ducc.pythonanywhere.com/flaggle/)
 -   Flags (2): [Flaggle](https://flaggle.app/)
 -   Guess a phrase from a classic book: [Bookli](https://bookli.co.uk/)
--   Guess a song based on snippets: [Heardle](https://www.heardle.app/)
 -   Guess countries using silhouettes and position:
     [Worldle](https://worldle.teuteuf.fr/)
 -   Guess the movie using screenshots: [Movlie](https://movlie.org/)
