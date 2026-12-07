@@ -127,6 +127,7 @@ Non-word guesses
 -   Flags (2): [Flaggle](https://flaggle.app/)
 -   Guess a phrase from a classic book: [Bookli](https://bookli.co.uk/)
 -   Guess a song based on snippets: [Heardle](https://www.heardle.app/)
+-   Guess countries on a 3D globe using heat-color distance clues (daily & unlimited): [Globle Unlimited](https://globle-unlimited.com/)
 -   Guess countries using silhouettes and position:
     [Worldle](https://worldle.teuteuf.fr/)
 -   Guess the movie using screenshots: [Movlie](https://movlie.org/)
