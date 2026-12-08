@@ -145,6 +145,7 @@ Non-word guesses
 -   Routes through the NYC metro:
     [Subwaydle](https://www.subwaydle.com/)
 -   Statistics: [Learnle](https://learnle.net/)
+-   Top-10 ranking risk-reward trivia (daily & unlimited): [Cliffle](https://cliffle.app/)
 -   U.S States based on Google Maps (a-la Geoguesser): [Wheredle](https://wheredle.xyz/)
 
 Competitive games
