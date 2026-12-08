@@ -110,6 +110,7 @@ Alternate rules
     [Quintessential](https://quintessential.fun/)
 -   Variable word length: [Hello Wordl](https://hellowordl.net/)
 -   Words without «e»: [QWRTL](https://limpet.net/qwrtl/)
+-   Written clue with unlimited guesses (5 rounds): [One Clue Word (Bonus Puzzles)](https://bonuspuzzles.com/wordle-in-1/)
 
 Other languages
 ---------------
