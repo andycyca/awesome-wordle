@@ -57,6 +57,7 @@ Alternative word lists
 -   NSFW vocabulary: [Lewdle](https://www.lewdlegame.com/)
 -   Pet-related vocabulary: [Pawrdle](https://www.pawrdle.com/)
 -   Pokemon: [Squirdle](https://squirdle.fireblend.com/)
+-   Pokemon 4x4 connections & 6-Pokemon chain: [PokeSort](https://pokesort.org/)
 -   Profanities: [Sweardle](https://sweardle.com/)
 -   SEO terms: [Searchdle](https://wtfseo.com/searchdle/)
 -   Star Wars: [Star Wordle](https://www.starwordle.com/)
