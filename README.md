@@ -145,6 +145,7 @@ Non-word guesses
 -   Routes through the NYC metro:
     [Subwaydle](https://www.subwaydle.com/)
 -   Statistics: [Learnle](https://learnle.net/)
+-   Trivia (7-stage no-repeat volcano climb in 5 languages): [Kabloom Game](https://kabloomgame.com/)
 -   U.S States based on Google Maps (a-la Geoguesser): [Wheredle](https://wheredle.xyz/)
 
 Competitive games
