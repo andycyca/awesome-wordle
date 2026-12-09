@@ -158,3 +158,4 @@ Competitive games
 -   [Wordle with
     friends](https://mottaquikarim.github.io/wordle_with_friends/)
 -   [Worduel](https://worduel.albertjvm.ca/)
+- [CortexTest](https://cortextest.com/) - Free online cognitive, spatial & sensory tests: Paper Folding, 3D Rotation, Corsi Blocks, Dual N-Back, F1 Reaction, Stroop, Illusions, and Brain FPS.
