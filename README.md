@@ -89,6 +89,8 @@ Alternate rules
     [Tusmo](https://www.tusmo.xyz/)
 -   Maximizer of guesses: [Evil
     wordle](https://swag.github.io/evil-wordle/)
+-   Minesweeper + Wordle, the bombs spell the answer:
+    [Keysweeper](https://axisless.com/keysweeper/)
 -   Navigate guesses based on an answer:
     [Reversle](https://reversle.net/)
 -   Narrowed-down pool guesses based on a set of correct letters:
