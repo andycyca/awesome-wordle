@@ -103,6 +103,8 @@ Alternate rules
     [Passwordle](https://passwordle.com/)
 -   Positional clues (based on alphabetic order): [Wordle
     peaks](https://vegeta897.github.io/wordle-peaks/)
+-   Progressive 5-clue constraint deduction & 1-word association:
+    [Cluedle.org](https://cluedle.org/)
 -   Reverse Wordle with a hidden word:
     [Revertle](https://www.puppetsquid.com/revertle/)
 -   Semantic proximity: [Semantle](https://semantle.novalis.org/)
