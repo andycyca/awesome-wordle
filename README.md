@@ -66,8 +66,6 @@ Alternative word lists
 
 -   College football: [CFBordle](https://cfbordle.redditcfb.com/)
 -   Current NBA player: [Poeltl](https://poeltl.dunk.town/)
--   Cyclists: [Bikle](https://giop98.github.io/bikle/)
--   Hockey: [Gordle](https://gordle.herokuapp.com/)
 -   MLB players: [WARdle](https://wardle.app/)
 -   NFL players: [Weddle](https://www.weddlegame.com/)
 -   Soccer players: [Futbolle](https://futbolle.com/)
@@ -157,4 +155,5 @@ Competitive games
 -   [Wordle off](http://wordle.jonyork.net/)
 -   [Wordle with
     friends](https://mottaquikarim.github.io/wordle_with_friends/)
+-   [Vroomillion Unlimited](https://vroomillion.online/) (8-bit highway rarity trivia racer with daily race, ghost-car duels, and local 2P mode)
 -   [Worduel](https://worduel.albertjvm.ca/)
