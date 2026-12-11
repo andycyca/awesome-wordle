@@ -122,6 +122,7 @@ Non-word guesses
 
 -   Aspect ratio of a stretched photo: [Stretchdle](https://seekdle.com/stretchdle/)
 -   Chess openings: [Chessle](https://jackli.gg/chessle/)
+-   Crowd consensus (slider estimation with 608-prompt unlimited mode & 4 free packs): [PlayHerdict](https://playherdict.com/)
 -   Flags (1) with similar flags/colors:
     [Flaggle](https://ducc.pythonanywhere.com/flaggle/)
 -   Flags (2): [Flaggle](https://flaggle.app/)
