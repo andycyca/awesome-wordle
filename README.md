@@ -26,9 +26,11 @@ By number of parallel guesses
 -----------------------------
 
 -   2 parallel games: [Dordle](https://zaratustra.itch.io/dordle)
--   4 parallel games: [Quordle](https://www.quordle.com/#/)
--   8 parallel games: [Octordle](https://octordle.com/)
--   16 parallel games (1): [Sdecordle](https://www.sedecordle.com/)
+-   4 parallel games:
+    [Quordle](https://www.merriam-webster.com/games/quordle/)
+-   8 parallel games:
+    [Octordle](https://www.merriam-webster.com/games/octordle/)
+-   16 parallel games (1): [Sdecordle](https://sedecordle.com/)
 -   16 parallel games (2): [Hexadecordle](https://hexadecordle.co.uk/)
 -   32 parallel games: [Duotrigordle](https://duotrigordle.com/)
 -   1000 parallel games:
@@ -51,8 +53,7 @@ Alternative word lists
 -   Food: [Foodle](https://food-le.co/)
 -   IATA Codes: [Airportle](https://airportle.scottscheapflights.com/)
 -   LGBT+ vocabulary: [Queerdle](https://queerdle.com/)
--   LoTR: [Lordle of the
-    Rings](https://digitaltolkien.github.io/vue-wordle/)
+-   LoTR: [Lordle of the Rings](https://lordle.digitaltolkien.com/)
 -   Musical and choral vocabulary: [Bydrle](https://www.byrdle.net/)
 -   NSFW vocabulary: [Lewdle](https://www.lewdlegame.com/)
 -   Pet-related vocabulary: [Pawrdle](https://www.pawrdle.com/)
@@ -100,12 +101,12 @@ Alternate rules
 -   Play a round of Wordle and then guess another playuer’s guesses:
     [Word-wordle-dle](https://wor-wordle-dle.com/)
 -   Password guessing (alphanumeric + symbol characters):
-    [Passwordle](https://passwordle.com/)
+    [Passwordle](https://passwordle.securitribe.com/)
 -   Positional clues (based on alphabetic order): [Wordle
     peaks](https://vegeta897.github.io/wordle-peaks/)
 -   Reverse Wordle with a hidden word:
     [Revertle](https://www.puppetsquid.com/revertle/)
--   Semantic proximity: [Semantle](https://semantle.novalis.org/)
+-   Semantic proximity: [Semantle](https://semantle.com/)
 -   Swap letters of already-placed guesses with a common theme:
     [Quintessential](https://quintessential.fun/)
 -   Variable word length: [Hello Wordl](https://hellowordl.net/)
@@ -123,7 +124,7 @@ Non-word guesses
 -   Aspect ratio of a stretched photo: [Stretchdle](https://seekdle.com/stretchdle/)
 -   Chess openings: [Chessle](https://jackli.gg/chessle/)
 -   Flags (1) with similar flags/colors:
-    [Flaggle](https://ducc.pythonanywhere.com/flaggle/)
+    [Flaggle](https://www.flaggle.net/)
 -   Flags (2): [Flaggle](https://flaggle.app/)
 -   Guess a phrase from a classic book: [Bookli](https://bookli.co.uk/)
 -   Guess a song based on snippets: [Heardle](https://www.heardle.app/)
@@ -134,7 +135,7 @@ Non-word guesses
 -   League of Legends champion clues, silhouettes, and grids: [LoLdoku](https://www.loldoku.gg/)
 -   Mathematical equations (0):
     [Addle](https://alex.strinka.net/programs/addle/)
--   Mathematical equations (1): [Equatle](http://www.equatle.com/)
+-   Mathematical equations (1): [Equatle](https://www.equatle.com/)
 -   Mathematical equations (2): [Mathle](https://mathlegame.com/)
 -   Mathematical equations (3): [Mathler](https://www.mathler.com/)
 -   Mathematical equations (4): [Nerdle](https://nerdlegame.com/)
@@ -154,7 +155,7 @@ Competitive games
 -   [WordHoot](https://wordhoot.com/)
 -   [Wordle cup](https://wordlecup.io/)
 -   [Wordle golf](https://wordle-golf.netlify.app/)
--   [Wordle off](http://wordle.jonyork.net/)
+-   [Wordle off](https://wordle.jonyork.net/)
 -   [Wordle with
     friends](https://mottaquikarim.github.io/wordle_with_friends/)
 -   [Worduel](https://worduel.albertjvm.ca/)
