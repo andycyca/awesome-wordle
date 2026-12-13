@@ -82,6 +82,7 @@ Alternate rules
 -   Connect two 4-letter words: [Weaver](https://wordwormdormdork.com/)
 -   Crossword + Wordle:
     [Crosswordle](https://crosswordle.serializer.ca/)
+-   Crossword with letter tiles instead of typing: [GTA6dle](https://gta6dle.app/)
 -   Guess a 5-letter string (not necessarily a letter): [Play
     Nerdle](http://www.playnerdle.com/)
 -   Interlocked guesses: [Squardle](https://fubargames.se/squardle/)
