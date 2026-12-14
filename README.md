@@ -132,6 +132,7 @@ Non-word guesses
 -   Guess the movie using screenshots: [Movlie](https://movlie.org/)
 -   Guess the hexadecimal number: [Hexle](https://jamesl.me/hexle/)
 -   League of Legends champion clues, silhouettes, and grids: [LoLdoku](https://www.loldoku.gg/)
+-   Logic puzzles (10 daily games including Queens, Train Tracks, Arrows, and Number Merge): [Puzzledoku](https://puzzledoku.com/daily/)
 -   Mathematical equations (0):
     [Addle](https://alex.strinka.net/programs/addle/)
 -   Mathematical equations (1): [Equatle](http://www.equatle.com/)
