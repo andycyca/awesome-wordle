@@ -70,6 +70,7 @@ Alternative word lists
 -   Hockey: [Gordle](https://gordle.herokuapp.com/)
 -   MLB players: [WARdle](https://wardle.app/)
 -   NFL players: [Weddle](https://www.weddlegame.com/)
+-   NFL quarterback reads: [QB Dimes](https://qbdimes.com/) (Daily 5, 320-play Unlimited Mode, Anti-Blitz Drills)
 -   Soccer players: [Futbolle](https://futbolle.com/)
 
 Alternate rules
