@@ -139,8 +139,10 @@ Non-word guesses
 -   Mathematical equations (3): [Mathler](https://www.mathler.com/)
 -   Mathematical equations (4): [Nerdle](https://nerdlegame.com/)
 -   Mathematical equations (5): [Numberle](https://numberle.org/)
+-   Most common answer daily trivia (English & Spanish): [Noillirk](https://noillirk.vip/)
 -   Prices of goods in Spain: [QUANTO](https://quanto.juancroldan.com/)
 -   Prime numbers: [primel](https://cojofra.github.io/primel/)
+-   Rarest valid answer daily trivia: [Rarest Answer](https://rarestanswer.xyz/)
 -   Rotating shapes: [Shaple](https://swag.github.io/shaple/)
 -   Routes through the NYC metro:
     [Subwaydle](https://www.subwaydle.com/)
