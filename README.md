@@ -70,7 +70,7 @@ Alternative word lists
 -   Hockey: [Gordle](https://gordle.herokuapp.com/)
 -   MLB players: [WARdle](https://wardle.app/)
 -   NFL players: [Weddle](https://www.weddlegame.com/)
--   NFL rarity quiz (rarest valid answer wins):
+-   NFL rarity quiz (rare answers score more):
     [Blitzillion](https://blitzillion.io/)
 -   Soccer players: [Futbolle](https://futbolle.com/)
 
