@@ -71,6 +71,7 @@ Alternative word lists
 -   MLB players: [WARdle](https://wardle.app/)
 -   NFL players: [Weddle](https://www.weddlegame.com/)
 -   Soccer players: [Futbolle](https://futbolle.com/)
+-   Soccer & football rare-answer trivia: [Goalillion](https://goalillion.com/)
 
 Alternate rules
 ---------------
