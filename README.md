@@ -122,6 +122,7 @@ Non-word guesses
 
 -   Aspect ratio of a stretched photo: [Stretchdle](https://seekdle.com/stretchdle/)
 -   Chess openings: [Chessle](https://jackli.gg/chessle/)
+-   Color mixing (38-band Kubelka-Munk oil paint physics, 540+ colors & 1v1 duels): [ColorMatching.io](https://colormatching.io/)
 -   Flags (1) with similar flags/colors:
     [Flaggle](https://ducc.pythonanywhere.com/flaggle/)
 -   Flags (2): [Flaggle](https://flaggle.app/)
