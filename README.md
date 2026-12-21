@@ -121,6 +121,7 @@ Non-word guesses
 ----------------
 
 -   Aspect ratio of a stretched photo: [Stretchdle](https://seekdle.com/stretchdle/)
+-   Blind-wager daily trivia with Unlimited mode, 200-day archive, and 1v1 duels: [Daily360.io](https://daily360.io/)
 -   Chess openings: [Chessle](https://jackli.gg/chessle/)
 -   Flags (1) with similar flags/colors:
     [Flaggle](https://ducc.pythonanywhere.com/flaggle/)
