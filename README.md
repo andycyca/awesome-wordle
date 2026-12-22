@@ -141,6 +141,8 @@ Non-word guesses
 -   Mathematical equations (5): [Numberle](https://numberle.org/)
 -   Prices of goods in Spain: [QUANTO](https://quanto.juancroldan.com/)
 -   Prime numbers: [primel](https://cojofra.github.io/primel/)
+-   Rarest correct answer to Marvel Rivals trivia:
+    [Rivallion](https://www.rivallion.com/)
 -   Rotating shapes: [Shaple](https://swag.github.io/shaple/)
 -   Routes through the NYC metro:
     [Subwaydle](https://www.subwaydle.com/)
