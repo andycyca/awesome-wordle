@@ -128,6 +128,8 @@ Non-word guesses
     [Flaggle](https://ducc.pythonanywhere.com/flaggle/)
 -   Flags (2): [Flaggle](https://flaggle.app/)
 -   Guess a phrase from a classic book: [Bookli](https://bookli.co.uk/)
+
+[Bookillion](https://bookillion.io/) - A free daily books and reading rarity quiz. Name authors, books, characters, and fantasy/romance series; rarer answers score more.
 -   Guess a song based on snippets: [Heardle](https://www.heardle.app/)
 -   Guess countries using silhouettes and position:
     [Worldle](https://worldle.teuteuf.fr/)
