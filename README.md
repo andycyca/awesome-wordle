@@ -121,6 +121,8 @@ Non-word guesses
 ----------------
 
 -   Aspect ratio of a stretched photo: [Stretchdle](https://seekdle.com/stretchdle/)
+-   Books, authors, characters, and fantasy/romance series (rarer answers score more):
+    [Bookillion](https://bookillion.io/)
 -   Chess openings: [Chessle](https://jackli.gg/chessle/)
 -   Flags (1) with similar flags/colors:
     [Flaggle](https://ducc.pythonanywhere.com/flaggle/)
