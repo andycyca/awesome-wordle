@@ -122,6 +122,9 @@ Non-word guesses
 
 -   Aspect ratio of a stretched photo: [Stretchdle](https://seekdle.com/stretchdle/)
 -   Chess openings: [Chessle](https://jackli.gg/chessle/)
+-   Dutch municipalities by outline: [Omtrek](https://dagspellen.nl/omtrek?van=awesomewordle)
+-   Dutch railway stations on a train line:
+    [Tussenstop](https://dagspellen.nl/raad-het-station?van=awesomewordle)
 -   Flags (1) with similar flags/colors:
     [Flaggle](https://ducc.pythonanywhere.com/flaggle/)
 -   Flags (2): [Flaggle](https://flaggle.app/)
