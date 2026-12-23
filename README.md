@@ -120,6 +120,8 @@ Other languages
 Non-word guesses
 ----------------
 
+-   Anime and manga series, characters and studios (rarer answers
+    score more): [Otakillion](https://otakillion.io/)
 -   Aspect ratio of a stretched photo: [Stretchdle](https://seekdle.com/stretchdle/)
 -   Chess openings: [Chessle](https://jackli.gg/chessle/)
 -   Flags (1) with similar flags/colors:
