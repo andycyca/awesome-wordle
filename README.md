@@ -125,6 +125,8 @@ Non-word guesses
 -   Flags (1) with similar flags/colors:
     [Flaggle](https://ducc.pythonanywhere.com/flaggle/)
 -   Flags (2): [Flaggle](https://flaggle.app/)
+-   K-dramas, actors and OSTs (rarer answers score more):
+    [Dramillion](https://dramillion.io/?utm_source=awesome-wordle&utm_medium=directory)
 -   Guess a phrase from a classic book: [Bookli](https://bookli.co.uk/)
 -   Guess a song based on snippets: [Heardle](https://www.heardle.app/)
 -   Guess countries using silhouettes and position:
