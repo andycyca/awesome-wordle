@@ -109,6 +109,7 @@ Alternate rules
 -   Swap letters of already-placed guesses with a common theme:
     [Quintessential](https://quintessential.fun/)
 -   Variable word length: [Hello Wordl](https://hellowordl.net/)
+-   Word ladder — change one letter at a time: [WordJump](https://wordjump.fun/)
 -   Words without «e»: [QWRTL](https://limpet.net/qwrtl/)
 
 Other languages
