@@ -87,6 +87,8 @@ Alternate rules
 -   Interlocked guesses: [Squardle](https://fubargames.se/squardle/)
 -   Lingo and Motus (French TV show) mashup:
     [Tusmo](https://www.tusmo.xyz/)
+-   Link two pictures with one word, rarer links score more:
+    [ODDLINK](https://www.oddlink.me/)
 -   Maximizer of guesses: [Evil
     wordle](https://swag.github.io/evil-wordle/)
 -   Navigate guesses based on an answer:
