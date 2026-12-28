@@ -69,6 +69,7 @@ Alternative word lists
 -   Cyclists: [Bikle](https://giop98.github.io/bikle/)
 -   Hockey: [Gordle](https://gordle.herokuapp.com/)
 -   MLB players: [WARdle](https://wardle.app/)
+-   NBA player surnames: [Bucketle NBA Wordle](https://bucketle.com/nba-wordle)
 -   NFL players: [Weddle](https://www.weddlegame.com/)
 -   Soccer players: [Futbolle](https://futbolle.com/)
 
