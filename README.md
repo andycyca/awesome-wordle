@@ -50,6 +50,7 @@ Alternative word lists
     Whodle](https://doctor-whodle.vercel.app/)
 -   Food: [Foodle](https://food-le.co/)
 -   IATA Codes: [Airportle](https://airportle.scottscheapflights.com/)
+-   Japanese tea vocabulary: [TeaDle](https://www.prefecturestea.com/daily-tea-wordle)
 -   LGBT+ vocabulary: [Queerdle](https://queerdle.com/)
 -   LoTR: [Lordle of the
     Rings](https://digitaltolkien.github.io/vue-wordle/)
