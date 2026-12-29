@@ -129,6 +129,8 @@ Non-word guesses
 -   Guess a song based on snippets: [Heardle](https://www.heardle.app/)
 -   Guess countries using silhouettes and position:
     [Worldle](https://worldle.teuteuf.fr/)
+-   Guess the movie by asking an AI yes/no questions:
+    [Movie Chat](https://moviechat.es/)
 -   Guess the movie using screenshots: [Movlie](https://movlie.org/)
 -   Guess the hexadecimal number: [Hexle](https://jamesl.me/hexle/)
 -   League of Legends champion clues, silhouettes, and grids: [LoLdoku](https://www.loldoku.gg/)
