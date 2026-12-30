@@ -114,6 +114,7 @@ Alternate rules
 Other languages
 ---------------
 
+-   German: [Krillion auf Deutsch](https://krillion.de/) (daily open-ended trivia, 7 questions, rarest answer wins)
 -   Multiple languages: [Wordle game](https://wordlegame.org/)
 -   Turkish: [Harf Avı](https://harfavi.com/) (TDK dictionary, 4–9 letters, unlimited mode)
 
