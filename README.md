@@ -71,6 +71,7 @@ Alternative word lists
 -   MLB players: [WARdle](https://wardle.app/)
 -   NFL players: [Weddle](https://www.weddlegame.com/)
 -   Soccer players: [Futbolle](https://futbolle.com/)
+-   Sports rarity trivia: [Skillion](https://skillion.io/?utm_source=awesome-wordle&utm_medium=directory) — Seven daily prompts, 25 seconds each; rarer valid answers score more.
 
 Alternate rules
 ---------------
