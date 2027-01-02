@@ -82,6 +82,7 @@ Alternate rules
 -   Connect two 4-letter words: [Weaver](https://wordwormdormdork.com/)
 -   Crossword + Wordle:
     [Crosswordle](https://crosswordle.serializer.ca/)
+-   Daily 4-letter word ladder matching shortest Par (with optional hints and Unlimited practice, free with no sign-up): [Rungle](https://gameseachday.com/rungle)
 -   Guess a 5-letter string (not necessarily a letter): [Play
     Nerdle](http://www.playnerdle.com/)
 -   Interlocked guesses: [Squardle](https://fubargames.se/squardle/)
